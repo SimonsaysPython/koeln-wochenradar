@@ -246,7 +246,7 @@ section.day{display:block!important;padding-block:44px 8px}
 <div class="wrap">
   <div class="topbar">
     <div class="brand"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="5.5"/><circle cx="12" cy="12" r="1.6" fill="currentColor" stroke="none"/><path d="M12 12 19 5" stroke-linecap="round"/></svg>Wochenradar Köln</div>
-    <nav aria-label="Seitenbereiche"><a href="#regal">Reinhören</a><a href="#woche">Programm</a><span class="kw">KW 49–50 · 30. Nov – 13. Dez</span></nav>
+    <nav aria-label="Seitenbereiche"><a href="#regal">Reinhören</a><a href="#woche">Programm</a><span class="kw">KW 50–51 · 7. – 20. Dez</span></nav>
   </div>
 
   <header class="hero">
@@ -281,8 +281,8 @@ section.day{display:block!important;padding-block:44px 8px}
   <main id="list"></main>
 
   <footer>
-    <span>Stand: Montag, 30. November 2026. Zeiten und Preise können sich ändern, vor dem Losgehen kurz checken.</span>
-    <span>Ticketpreise &amp; Verfügbarkeit laut Eventim (inkl. Gebühren): KW 49 Stand 24.11., KW 50 Stand 30.11. Privates, nicht-kommerzielles Projekt. Quellen: Resident Advisor, technoairlines.com, Songkick, mvp.de, koeln.de, morgengrau.net, eventim.de. Coverbilder werden von SoundCloud und YouTube geladen, dabei geht deine IP-Adresse an diese Dienste. Gemerkte Events bleiben nur in diesem Browser.</span>
+    <span>Stand: Montag, 7. Dezember 2026. Zeiten und Preise können sich ändern, vor dem Losgehen kurz checken.</span>
+    <span>Ticketpreise &amp; Verfügbarkeit laut Eventim (inkl. Gebühren): KW 50 und KW 51 Stand 7.12. Privates, nicht-kommerzielles Projekt. Quellen: Resident Advisor, technoairlines.com, Songkick, mvp.de, koeln.de, morgengrau.net, stadtgarten.de, eventim.de. Coverbilder werden von SoundCloud und YouTube geladen, dabei geht deine IP-Adresse an diese Dienste. Gemerkte Events bleiben nur in diesem Browser.</span>
   </footer>
 </div>
 
@@ -392,6 +392,41 @@ const EMBED = {
   "Korolova": "https://soundcloud.com/korolovadj/korolova-live-tomorrowland-1",
   "Miara": "https://soundcloud.com/korolovadj/korolova-b2b-miara-live-barcelona-spain-melodic-techno-dj-mix-2025",
   "Bobaz Lobster": "https://soundcloud.com/sachsentrance/bobaz-lobster-sachsentrance-podcast-154",
+  "Mika Noé": "yt:vG1AMyjaJTw",
+  "Mo-Torres": "yt:vDvNUylAAMk",
+  "Gregor Hägele": "yt:HFiWYkzXsdA",
+  "Brings": "yt:dpVAaR5_FtI",
+  "Årabrot": "yt:JwL8CwzDKSw",
+  "City of the Sun": "yt:bbsOf-fAepo",
+  "New York Voices": "yt:hPLYiifW7Kg",
+  "Ibeyi": "yt:lHRAPIwsS5I",
+  "Goldroger": "yt:tTBgEhyXepA",
+  "RAF Camora": "yt:xa_eri_abOI",
+  "Fejká": "yt:6onBfxi9eFU",
+  "Danger Dan": "yt:L2Kf0UmC-4s",
+  "Unheilig": "yt:r80qGe0ftaw",
+  "Oiro": "yt:eA1FWduCHzQ",
+  "Kommando Marlies": "yt:gglr1vPDtes",
+  "Jamin": "yt:y-DhowU4_Eg",
+  "The Queen Kings": "yt:DjhyVTHbNFA",
+  "Höhner": "yt:e_iLq5-VZ50",
+  "Haller": "yt:i4y_tNfU5NA",
+  "Mathias Kaden": "https://soundcloud.com/rekids/house-of-rekids-mix-show-19-mathias-kaden",
+  "Radio Slave": "https://soundcloud.com/madradio_co/radio-slave-live-special-dj",
+  "Sandilé": "https://soundcloud.com/slothboogie/slothboogie-guestmix-342-sandile",
+  "Dax J": "https://soundcloud.com/daxj/dax-j-boiler-room-berlin-2022",
+  "Krackk": "https://soundcloud.com/krackkheart/tresor-berlin-07-jan-2026",
+  "Robin Tasi": "https://soundcloud.com/robintasi/home-session-b2b-krackk-21-jun-25",
+  "Thalo Santana": "https://soundcloud.com/blackbouwierecords/bouwcast-008-mixed-by-thalo-santana",
+  "Sedaction": "https://soundcloud.com/pollerwiesen/pollerwiesen-16-sedaction",
+  "Ada Luvv": "https://soundcloud.com/adalovvve/ada-luvv-for-hor-berlin-200322",
+  "Acid Pauli": "https://soundcloud.com/platform/acid-puli",
+  "Egna": "https://soundcloud.com/lullabyy_music/egna-out-of-the-frame-dj-set",
+  "Ivan Smagghe": "https://soundcloud.com/riohostel/rio-014-ivan-smagghe-recorded-live-at-bonanza-2025",
+  "dj sweet6teen": "https://soundcloud.com/phantasydance/live-phantasy-dance-dj-sweet6teen-060424",
+  "Somewhen": "https://soundcloud.com/somewhen-1/somewhen-44-festival-dj-set",
+  "two girls one mom": "https://soundcloud.com/shifted-festival/two-girls-one-mom",
+  "KUKO": "https://soundcloud.com/kukocologne/hor-berlin-live-set",
 };
 const isYT = u => u.startsWith("yt:");
 const ytId = u => u.slice(3);
@@ -401,13 +436,6 @@ const embedSrc = u => isYT(u)
   : "https://w.soundcloud.com/player/?url=" + encodeURIComponent(u) + "&color=%2356633f&auto_play=true&hide_related=true&show_comments=false&show_user=true&show_reposts=false&visual=false";
 
 const DAYS = [
-  {id:"mo30", d:"Mo", n:30, m:11, w:49, name:"Montag",     kind:"live"},
-  {id:"di1",  d:"Di", n:1,  m:12, w:49, name:"Dienstag",   kind:"live"},
-  {id:"mi2",  d:"Mi", n:2,  m:12, w:49, name:"Mittwoch",   kind:"live"},
-  {id:"do3",  d:"Do", n:3,  m:12, w:49, name:"Donnerstag", kind:"live"},
-  {id:"fr4",  d:"Fr", n:4,  m:12, w:49, name:"Freitag",    kind:"club"},
-  {id:"sa5",  d:"Sa", n:5,  m:12, w:49, name:"Samstag",    kind:"club"},
-  {id:"so6",  d:"So", n:6,  m:12, w:49, name:"Sonntag",    kind:"live"},
   {id:"mo7",  d:"Mo", n:7,  m:12, w:50, name:"Montag",     kind:"live"},
   {id:"di8",  d:"Di", n:8,  m:12, w:50, name:"Dienstag",   kind:"live"},
   {id:"mi9",  d:"Mi", n:9,  m:12, w:50, name:"Mittwoch",   kind:"live"},
@@ -415,108 +443,18 @@ const DAYS = [
   {id:"fr11", d:"Fr", n:11, m:12, w:50, name:"Freitag",    kind:"club"},
   {id:"sa12", d:"Sa", n:12, m:12, w:50, name:"Samstag",    kind:"club"},
   {id:"so13", d:"So", n:13, m:12, w:50, name:"Sonntag",    kind:"live"},
+  {id:"mo14", d:"Mo", n:14, m:12, w:51, name:"Montag",     kind:"live"},
+  {id:"di15", d:"Di", n:15, m:12, w:51, name:"Dienstag",   kind:"live"},
+  {id:"mi16", d:"Mi", n:16, m:12, w:51, name:"Mittwoch",   kind:"live"},
+  {id:"do17", d:"Do", n:17, m:12, w:51, name:"Donnerstag", kind:"live"},
+  {id:"fr18", d:"Fr", n:18, m:12, w:51, name:"Freitag",    kind:"club"},
+  {id:"sa19", d:"Sa", n:19, m:12, w:51, name:"Samstag",    kind:"club"},
+  {id:"so20", d:"So", n:20, m:12, w:51, name:"Sonntag",    kind:"live"},
 ];
-const WEEKS = [{w:49, label:"Diese Woche", range:"30. Nov – 6. Dez"},{w:50, label:"Nächste Woche", range:"7. – 13. Dez"}];
-const MONTHS = {11:"November", 12:"Dezember"};
+const WEEKS = [{w:50, label:"Diese Woche", range:"7. – 13. Dez"},{w:51, label:"Nächste Woche", range:"14. – 20. Dez"}];
+const MONTHS = {12:"Dezember"};
 
 const EVENTS = [
-  /* ── KW 49 ── */
-  {day:"mo30", id:"berq", time:"20:00", title:"Berq", venue:"Palladium", area:"Mülheim",
-   why:"Deutscher Songwriter mit großer, rauer Stimme und viel Gefühl. Gleich drei Abende im Palladium, heute laut Songkick schon ausverkauft.",
-   acts:[{n:"Berq", u:SC("Berq")}]},
-  {day:"mo30", id:"sinabathaie", time:"19:00", title:"Sina Bathaie", venue:"Club Bahnhof Ehrenfeld", area:"Ehrenfeld",
-   why:"Persische Santur trifft sanfte Elektronik. Meditativ, warm, gut zum Runterkommen am Montag.",
-   acts:[{n:"Sina Bathaie", u:SC("Sina Bathaie")}],
-   link:"https://www.technoairlines.com/event/sina-bathaie-white-lotus-world-tour-back-together-cologne-club-bahnhof-ehrenfeld-2026-11-30"},
-  {day:"mo30", id:"tiffanyday", time:"20:00", title:"Tiffany Day", venue:"Die Kantine", area:"Longerich",
-   why:"US-Pop zwischen Ohrwurm und Augenzwinkern. Halo Tour, Support: Somewhere Special.",
-   acts:[{n:"Tiffany Day", u:SC("Tiffany Day")}]},
-  {day:"mo30", id:"beamsplitter", time:"20:00", title:"NICA live: BEAM SPLITTER x Jonas Engel", venue:"JAKI im Stadtgarten", area:"Belgisches Viertel", price:"8–10 €", tag:"Experimentell",
-   why:"Stimme, Posaune, Saxofon und Elektronik, frei improvisiert. Sehr nah dran, sehr eigen, sehr günstig.",
-   acts:[{n:"Beam Splitter", u:SC("Beam Splitter Audrey Chen")},{n:"Jonas Engel", u:SC("Jonas Engel saxophone")}]},
-
-  {day:"di1", id:"gurriers", top:true, tix:{status:"gone", url:"https://www.eventim.de/event/gurriers-nobodys-coming-to-save-you-tour-2026-club-bahnhof-ehrenfeld-21697547/"}, time:"20:00", title:"Gurriers", venue:"Club Bahnhof Ehrenfeld", area:"Ehrenfeld", tag:"Post-Punk",
-   why:"Dubliner Post-Punk, laut, wütend und tanzbar. Eine von nur vier Deutschland-Shows, offiziell schon weg.",
-   acts:[{n:"Gurriers", u:SC("Gurriers")}]},
-  {day:"di1", id:"jamessmith", tix:{status:"ok", url:"https://www.eventim.de/event/james-smith-golden-age-europe-tour-2026-garagen-21691807/", price:"28,30 €"}, time:"20:00", title:"James Smith", venue:"Garagen", area:"",
-   why:"Britischer Songwriter mit Soul in der Stimme. Golden Age Tour, Support: Lorain.",
-   acts:[{n:"James Smith", u:SC("James Smith Golden Age")}]},
-  {day:"di1", id:"guanabatz", time:"19:00", title:"Guana Batz", venue:"Sonic Ballroom", area:"Ehrenfeld", tag:"Psychobilly",
-   why:"Psychobilly-Urgesteine aus England. Kontrabass, Haartolle, Kellerclub. Ein Dienstag, den du nicht vergisst.",
-   acts:[{n:"Guana Batz", u:SC("Guana Batz")}]},
-
-  {day:"mi2", id:"emf", tix:{status:"ok", url:"https://www.eventim.de/event/emf-luxor-21723048/", price:"32,90 €"}, time:"20:00", title:"EMF", venue:"Luxor", area:"Südstadt",
-   why:"Die Band hinter „Unbelievable“. 90er-Indie-Dance im kleinen Luxor. Support: KNIGHT$.",
-   acts:[{n:"EMF", u:SC("EMF Unbelievable")}]},
-  {day:"mi2", id:"coilguns", tix:{status:"ok", url:"https://www.eventim.de/event/coilguns-bumann-sohn-21774651/", price:"24,90 €"}, time:"20:00", title:"Coilguns", venue:"Bumann & Sohn", area:"Ehrenfeld", tag:"Noise-Rock",
-   why:"Schweizer Noise-Hardcore. Chaotisch, extrem laut, live eine Naturgewalt. Ohrstöpsel mitnehmen.",
-   acts:[{n:"Coilguns", u:SC("Coilguns")}]},
-  {day:"mi2", id:"mtjones", time:"20:00", title:"MT Jones", venue:"artheater", area:"Ehrenfeld",
-   why:"Songwriter-Abend im artheater, Joy Tour. Laut mvp.de zurzeit keine Tickets mehr.",
-   acts:[{n:"MT Jones", u:SC("MT Jones")}]},
-
-  {day:"do3", id:"tankbangas", top:true, tix:{status:"ok", url:"https://www.eventim.de/event/tank-and-the-bangas-the-last-balloon-tour-2026-luxor-21910549/", price:"35,20 €"}, time:"20:00", title:"Tank and the Bangas", venue:"Luxor", area:"Südstadt",
-   why:"Soul, Funk und Spoken Word aus New Orleans. Live eine der besten Bands überhaupt, und das im kleinen Luxor.",
-   acts:[{n:"Tank and the Bangas", u:SC("Tank and the Bangas")}]},
-  {day:"do3", id:"triggerfinger", tix:{status:"ok", url:"https://www.eventim.de/event/triggerfinger-live-2026-gebaeude-9-20653943/", price:"33,70 €"}, time:"20:00", title:"Triggerfinger", venue:"Gebäude 9", area:"Deutz",
-   why:"Belgisches Rock-Trio im Anzug, bekannt für ihr „I Follow Rivers“-Cover. Dreckig, groovy, sehr cool.",
-   acts:[{n:"Triggerfinger", u:SC("Triggerfinger")}]},
-  {day:"do3", id:"torikelly", tix:{status:"ok", url:"https://www.eventim.de/event/tori-kelly-god-must-really-love-me-europe-tour-carlswerk-victoria-21676344/", price:"47,75 €"}, time:"20:00", title:"Tori Kelly", venue:"Carlswerk Victoria", area:"Mülheim", tag:"R&B",
-   why:"Riesige Stimme, R&B und Gospel. God Must Really Love Me Tour.",
-   acts:[{n:"Tori Kelly", u:SC("Tori Kelly")}]},
-  {day:"do3", id:"zimmer90", tix:{status:"ok", url:"https://www.eventim.de/event/zimmer90-arthouse-tour-2026-die-kantine-21037576/", price:"38,95 €"}, time:"20:00", title:"Zimmer90", venue:"Die Kantine", area:"Longerich",
-   why:"Indie-Pop-Duo mit Synths und Sommer im Sound, auch im Dezember. Arthouse Tour.",
-   acts:[{n:"Zimmer90", u:SC("Zimmer90")}]},
-
-  {day:"fr4", id:"hoove", top:true, time:"23:00", title:"HOOVE mit Onur Özer", venue:"Gewölbe", area:"Hans-Böckler-Platz",
-   why:"Onur Özer ist Minimal-House-Legende, verspielt und hypnotisch. Dazu Julian Feierabend und Chiara Kley.",
-   acts:[{n:"Onur Özer", u:SCset("Onur Ozer")},{n:"Julian Feierabend", u:SCset("Julian Feierabend")},{n:"Chiara Kley", u:SCset("Chiara Kley")}],
-   link:"https://www.technoairlines.com/event/hoove-with-chiara-kley-julian-onur-ozer-gewolbe-2026-12-04"},
-  {day:"fr4", id:"gawlas", time:"23:00", title:"Klaudia Gawlas & Michael Klotz", venue:"Artheater", area:"Ehrenfeld",
-   why:"Klaudia Gawlas spielt sonst auf Mayday und Nature One. Treibender Techno, diesmal im Club.",
-   acts:[{n:"Klaudia Gawlas", u:SCset("Klaudia Gawlas")},{n:"Michael Klotz", u:SCset("Michael Klotz")}],
-   link:"https://www.technoairlines.com/event/klaudia-gawlas-michael-klotz-uvm-by-artofurbanlife-high-voltage-artheater-2026-12-04"},
-  {day:"fr4", id:"shdw", time:"23:00", title:"Aura: SHDW all night long", venue:"fi", area:"",
-   why:"Ein DJ, eine ganze Nacht. SHDW kann Spannung lange halten, dunkel und hypnotisch.",
-   acts:[{n:"SHDW", note:"all night long", u:SCset("SHDW")}],
-   link:"https://www.technoairlines.com/event/aura-at-fi-with-shdw-all-night-long-fi-2026-12-04"},
-  {day:"fr4", id:"doveellis", time:"20:00", title:"Dove Ellis", venue:"artheater", area:"Ehrenfeld", tag:"Konzert",
-   why:"Falls du vorher was Live willst: junger irischer Songwriter, zart und eigenwillig.",
-   acts:[{n:"Dove Ellis", u:SC("Dove Ellis")}]},
-
-  {day:"sa5", id:"skeemask", top:true, time:"23:00", title:"Schleuse Eins: Skee Mask & ATEQ", venue:"Gewölbe", area:"Hans-Böckler-Platz",
-   why:"Skee Mask aus München spielt Breakbeats, Techno und alles dazwischen. Zusammen mit ATEQ die ganze Nacht. Pflichttermin.",
-   acts:[{n:"Skee Mask", note:"all night long", u:SCset("Skee Mask")},{n:"ATEQ", u:SCset("ATEQ")}],
-   link:"https://ra.co/events/2562533"},
-  {day:"sa5", id:"fi3000", time:"23:00", title:"fi x 3000 Grad", venue:"fi", area:"",
-   why:"Das Berliner Label für melodischen, organischen House. Mollono.Bass, Corios, Maria Theresia von Eberg, Bonnie Spacey.",
-   acts:[{n:"Mollono.Bass", u:SCset("Mollono.Bass")},{n:"Corios", u:SCset("Corios")},{n:"Bonnie Spacey", u:SCset("Bonnie Spacey")}],
-   link:"https://ra.co/events/2555005"},
-  {day:"sa5", id:"odoberlin", time:"23:00", title:"Berlin Sound Therapy", venue:"Odonien", area:"Neuehrenfeld",
-   why:"Odonien Records holt Melbo & Falke aus Hamburg. Verträumter, warmer Tech-House. Dazu Alyne, TraumaMia, justUS.",
-   acts:[{n:"Melbo & Falke", u:SCset("Melbo Falke")},{n:"Alyne", u:SCset("Alyne")}],
-   link:"https://ra.co/events/2574959"},
-  {day:"sa5", id:"olympique", time:"22:00", title:"Club Olympique", venue:"Clubheim Olympia", area:"",
-   why:"Lockerer Abend mit HiHat, DJ PLUS PLUS und Vidal. Eher Disco und House als Techno.",
-   acts:[{n:"HiHat", u:SCset("HiHat")},{n:"DJ PLUS PLUS", u:SCset("DJ PLUS PLUS")},{n:"Vidal", u:SCset("Vidal")}],
-   link:"https://ra.co/events/2591015"},
-  {day:"sa5", id:"frankturner", time:"20:00", title:"The Revival Tour: Frank Turner, Chuck Ragan & Co.", venue:"Carlswerk Victoria", area:"Mülheim", tag:"Konzert",
-   why:"Punk-Folk zum Mitsingen, vier Typen mit Gitarre und viel Herz (dazu Tim Barry und Ben Nichols). Laut mvp.de zurzeit keine Tickets.",
-   acts:[{n:"Frank Turner", u:SC("Frank Turner")},{n:"Chuck Ragan", u:SC("Chuck Ragan")}]},
-
-  {day:"so6", id:"kidkapichi", tix:{status:"ok", url:"https://www.eventim.de/event/kid-kapichi-down-the-rabbit-hole-gebaeude-9-21491322/", price:"29,45 €"}, time:"20:00", title:"Kid Kapichi", venue:"Gebäude 9", area:"Deutz",
-   why:"Englischer Punk-Rock aus Hastings mit Wut im Bauch und Humor. Down The Rabbit Hole Tour.",
-   acts:[{n:"Kid Kapichi", u:SC("Kid Kapichi")}]},
-  {day:"so6", id:"filow", time:"19:00", title:"Filow", venue:"Palladium", area:"Mülheim", tag:"Rap",
-   why:"Deutschrap mit viel Energie, zusammen mit Ikkimel kam „Jiggy“. Laut mvp.de schon ausverkauft.",
-   acts:[{n:"Filow", u:SC("Filow")}]},
-  {day:"so6", id:"delinquent", time:"19:00", title:"Delinquent Habits", venue:"Club Bahnhof Ehrenfeld", area:"Ehrenfeld", tag:"Hip-Hop",
-   why:"Latin-Hip-Hop aus L.A. mit Bläsern. „Tres Delinquentes“ kennt jeder, der in den 90ern Radio gehört hat. 30-Jahre-Jubiläumstour.",
-   acts:[{n:"Delinquent Habits", u:SC("Delinquent Habits")}]},
-  {day:"so6", id:"verivery", time:"abends", title:"VERIVERY", venue:"Club Volta", area:"Mülheim", tag:"K-Pop",
-   why:"K-Pop-Boyband aus Seoul, perfekte Choreos, im kleinen Club Volta. Selten so nah dran.",
-   acts:[{n:"VERIVERY", u:SC("VERIVERY")}]},
-
   /* ── KW 50 ── */
   {day:"mo7", id:"novulent", top:true, tix:{status:"ok", url:"https://www.eventim.de/event/novulent-live-in-europe-2026-luxor-21773256/", price:"28,15 €"}, time:"20:00", title:"Novulent & Softcult", venue:"Luxor", area:"Südstadt", tag:"Alt-Rock",
    why:"Dicke Gitarrenwände, zerbrechliche Melodien. Und Softcult legen verträumten Shoegaze-Grunge obendrauf. Doppelpack im kleinen Luxor.",
@@ -537,8 +475,8 @@ const EVENTS = [
   {day:"di8", id:"vikopenglord", tix:{status:"ok", url:"https://www.eventim.de/event/viko-penglord-aquarium-on-tour-2026-club-bahnhof-ehrenfeld-21696779/", price:"38,50 €"}, time:"20:00", title:"viko & penglord", venue:"Club Bahnhof Ehrenfeld", area:"Ehrenfeld", tag:"Rap",
    why:"Lässiger Rap mit verspielten Beats, Aquarium Tour. Stark gefragt, also nicht ewig warten.",
    acts:[{n:"viko & penglord", u:SC("viko63 penglord")}]},
-  {day:"di8", id:"zebrahead", tix:{status:"hot", url:"https://www.eventim.de/event/zebrahead-drunk-and-shtty-in-every-city-live-music-hall-21008143/"}, time:"20:00", title:"Zebrahead", venue:"Live Music Hall", area:"Ehrenfeld", tag:"Pop-Punk",
-   why:"Punk-Rap-Party mit Bierdusche-Garantie. Vorher spielen Punkrock Factory Pop-Hits in Punk. Nur noch Fan-zu-Fan-Tickets.",
+  {day:"di8", id:"zebrahead", tix:{status:"gone", url:"https://www.eventim.de/event/zebrahead-drunk-and-shtty-in-every-city-live-music-hall-21008143/"}, time:"20:00", title:"Zebrahead", venue:"Live Music Hall", area:"Ehrenfeld", tag:"Pop-Punk",
+   why:"Punk-Rap-Party mit Bierdusche-Garantie. Vorher spielen Punkrock Factory Pop-Hits in Punk. Bei Eventim zurzeit nicht verfügbar.",
    acts:[{n:"Zebrahead", u:SC("Zebrahead")},{n:"Punkrock Factory", u:SC("Punkrock Factory")}]},
   {day:"di8", id:"frytz", tix:{status:"ok", url:"https://www.eventim.de/event/frytz-zeit-teilen-tour-2026-carlswerk-victoria-20974983/", price:"40,45 €"}, time:"20:00", title:"frytz", venue:"Carlswerk Victoria", area:"Mülheim", tag:"Deutschpop",
    why:"Deutscher Pop zwischen Rap und Gitarre, gebaut zum Mitsingen. Zeit teilen Tour.",
@@ -550,10 +488,10 @@ const EVENTS = [
   {day:"mi9", id:"dillon", top:true, tix:{status:"ok", url:"https://www.eventim.de/event/dillon-15th-anniversary-of-this-silence-kills-stadtgarten-koeln-21956702/", price:"44,85 €"}, time:"20:00", title:"Dillon", venue:"Stadtgarten", area:"Belgisches Viertel", tag:"Piano-Elektro",
    why:"15 Jahre „This Silence Kills“: zartes Klavier, leise Elektronik und eine Stimme, die Gänsehaut macht.",
    acts:[{n:"Dillon", u:SC("Dillon")}]},
-  {day:"mi9", id:"kodaline", tix:{status:"hot", url:"https://www.eventim.de/event/kodaline-farewell-tour-carlswerk-victoria-21462126/"}, time:"20:00", title:"Kodaline", venue:"Carlswerk Victoria", area:"Mülheim", tag:"Indie-Pop",
-   why:"Letzte Runde für die Iren: Abschiedstour mit großen Gefühlen und Hymnen. Nur noch Fan-zu-Fan-Tickets.",
+  {day:"mi9", id:"kodaline", tix:{status:"gone", url:"https://www.eventim.de/event/kodaline-farewell-tour-carlswerk-victoria-21462126/"}, time:"20:00", title:"Kodaline", venue:"Carlswerk Victoria", area:"Mülheim", tag:"Indie-Pop",
+   why:"Letzte Runde für die Iren: Abschiedstour mit großen Gefühlen und Hymnen. Bei Eventim nur noch Warteliste.",
    acts:[{n:"Kodaline", u:SC("Kodaline")}]},
-  {day:"mi9", id:"taera", tix:{status:"ok", url:"https://www.eventim.de/event/taera-yuca-22075842/", price:"31,75 €"}, time:"20:00", title:"TÄRA", venue:"Yuca", area:"Ehrenfeld", tag:"Pop",
+  {day:"mi9", id:"taera", tix:{status:"ok", url:"https://www.eventim.de/event/taera-yuca-22075842/", price:"29,45 €"}, time:"20:00", title:"TÄRA", venue:"Yuca", area:"Ehrenfeld", tag:"Pop",
    why:"Moderner Pop mit orientalischen Klangfarben. Zefiro Tour, im kuscheligen Yuca.",
    acts:[{n:"TÄRA", u:SC("TÄRA")}]},
   {day:"mi9", id:"kinsky", tix:{status:"ok", url:"https://www.eventim.de/event/philippa-kinsky-the-somebody-who-loves-tour-2026-theater-die-wohngemeinschaft-20912093/", price:"21,60 €"}, time:"20:00", title:"Philippa Kinsky", venue:"die wohngemeinschaft", area:"Belgisches Viertel", tag:"Singer-Songwriter",
@@ -616,8 +554,8 @@ const EVENTS = [
    why:"Falls du vorher was Live willst: fette Retro-Riffs und Orgel-Doom aus London. Mähne schütteln erlaubt.",
    acts:[{n:"Green Lung", u:SC("Green Lung")}]},
 
-  {day:"so13", id:"inna", tix:{status:"hot", url:"https://www.eventim.de/event/inna-echoes-tour-2026-carlswerk-victoria-21602366/"}, time:"20:00", title:"INNA", venue:"Carlswerk Victoria", area:"Mülheim", tag:"Dance-Pop",
-   why:"Rumänischer Dance-Pop zum Durchtanzen, Echoes Tour. Nur noch Fan-zu-Fan-Tickets.",
+  {day:"so13", id:"inna", tix:{status:"gone", url:"https://www.eventim.de/event/inna-echoes-tour-2026-carlswerk-victoria-21602366/"}, time:"20:00", title:"INNA", venue:"Carlswerk Victoria", area:"Mülheim", tag:"Dance-Pop",
+   why:"Rumänischer Dance-Pop zum Durchtanzen, Echoes Tour. Bei Eventim nur noch Warteliste.",
    acts:[{n:"INNA", u:SC("INNA")}]},
   {day:"so13", id:"halfme", tix:{status:"ok", url:"https://www.eventim.de/event/half-me-european-crusade-2026-gebaeude-9-21858576/", price:"34,50 €"}, time:"19:30", title:"Half Me", venue:"Gebäude 9", area:"Deutz", tag:"Hardcore",
    why:"Brachialer Hardcore mit Breakdowns zum Abreißen. Der Sonntag wird alles, nur nicht ruhig.",
@@ -625,6 +563,105 @@ const EVENTS = [
   {day:"so13", id:"pur", time:"abends", title:"PUR", venue:"LANXESS arena", area:"Deutz", tag:"Deutschpop",
    why:"Die Pop-Dauerbrenner füllen die Arena mit Mitsing-Hits. Ganze Familie, ganz viel „Abenteuerland“.",
    acts:[{n:"PUR", u:SC("PUR band")}]},
+  /* ── KW 51 ── */
+  {day:"mo14", id:"brings", tix:{status:"ok", url:"https://www.eventim.de/event/brings-das-weihnachtskonzert-3-0-tanzbrunnen-koeln-22050977/", price:"45,25 €"}, time:"19:30", title:"Brings: Das Weihnachtskonzert", venue:"Theater am Tanzbrunnen", area:"Deutz", tag:"Kölsch-Rock",
+   why:"Kölsch-Rock trifft Weihnachten. Schunkeln, mitsingen, Glühwein-Laune garantiert. Es gibt noch mehr Termine die Woche.",
+   acts:[{n:"Brings", u:SC("Brings")}]},
+  {day:"mo14", id:"motorres", tix:{status:"ok", url:"https://www.eventim.de/event/mo-torres-alle-jahre-wieder-unplugged-2026-die-halle-tor-2-22104028/", price:"49,90 €"}, time:"20:00", title:"Mo-Torres: Alle Jahre wieder (unplugged)", venue:"Die Halle Tor 2", area:"", tag:"Unplugged",
+   why:"Der Kölner Pop-Typ spielt akustisch und weihnachtlich. Viel Herz, wenig Strom. Laut Eventim stark gefragt.",
+   acts:[{n:"Mo-Torres", u:SC("Mo-Torres")}]},
+  {day:"mo14", id:"mikanoe", tix:{status:"gone", url:"https://www.eventim.de/event/mika-noe-live-2026-live-music-hall-22072689/"}, time:"19:30", title:"Mika Noé", venue:"Live Music Hall", area:"Ehrenfeld", tag:"Pop",
+   why:"Deutscher Pop mit großen Gefühlen und Ohrwurm-Refrains. Bei Eventim zurzeit nicht verfügbar.",
+   acts:[{n:"Mika Noé", u:SC("Mika Noé")}]},
+  {day:"mo14", id:"haegele", tix:{status:"gone", url:"https://www.eventim.de/event/gregor-haegele-wir-singen-weihnachtslieder-helios37-22283398/"}, time:"20:00", title:"Gregor Hägele: Wir singen Weihnachtslieder", venue:"Helios37", area:"Ehrenfeld", tag:"Singalong",
+   why:"Weihnachtslieder zum Mitsingen, alle zusammen. Klingt kitschig, ist aber genau richtig. Nur noch Warteliste.",
+   acts:[{n:"Gregor Hägele", u:SC("Gregor Hägele")}]},
+
+  {day:"di15", id:"arabrot", top:true, time:"abends", title:"Årabrot", venue:"Sonic Ballroom", area:"Ehrenfeld", tag:"Noise-Rock",
+   why:"Norwegischer Noise-Rock, düster und theatralisch. Im kleinen Sonic Ballroom drückt das direkt in die Magengrube.",
+   acts:[{n:"Årabrot", u:SC("Årabrot")}]},
+  {day:"di15", id:"newyorkvoices", tix:{status:"ok", url:"https://www.eventim.de/event/new-york-voices-the-last-concert-altes-pfandhaus-altes-pfandhaus-koeln-22364036/", price:"39,00 €"}, time:"20:30", title:"New York Voices: The Last Concert", venue:"Altes Pfandhaus", area:"Südstadt", tag:"Jazz",
+   why:"Vier Stimmen, perfekte Jazz-Harmonien, und das zum letzten Mal. Die frühe Show ist weg, das ist das Zusatzkonzert.",
+   acts:[{n:"New York Voices", u:SC("New York Voices")}]},
+  {day:"di15", id:"cityofthesun", tix:{status:"gone", url:"https://www.eventim.de/event/city-of-the-sun-jaki-klub-im-stadtgarten-21877357/"}, time:"20:00", title:"City of the Sun", venue:"JAKI im Stadtgarten", area:"Belgisches Viertel", tag:"Instrumental",
+   why:"Akustikgitarren und Drums aus New York, rasend schnell und trotzdem gefühlvoll. Laut Stadtgarten ausverkauft.",
+   acts:[{n:"City of the Sun", u:SC("City of the Sun")}]},
+
+  {day:"mi16", id:"ibeyi", top:true, time:"abends", title:"Ibeyi", venue:"Luxor", area:"Südstadt", tag:"Soul",
+   why:"Zwillingsschwestern aus Paris mit kubanischen Wurzeln. Zweistimmiger Gesang, Percussion, Gänsehaut. Tickets laut Songkick über Ticketmaster.",
+   acts:[{n:"Ibeyi", u:SC("Ibeyi")}]},
+  {day:"mi16", id:"fejka", tix:{status:"ok", url:"https://www.eventim.de/event/fejka-helios-37-22055178/", price:"28,10 €"}, time:"19:00", title:"Fejká", venue:"Helios37", area:"Ehrenfeld", tag:"Elektronik live",
+   why:"Melodische Elektronik, live gespielt. Warm, verträumt, tanzbar. Laut Eventim stark gefragt.",
+   acts:[{n:"Fejká", u:SC("Fejká")}]},
+  {day:"mi16", id:"goldroger", time:"20:00", title:"Goldroger: Live aus der Leere", venue:"Live Music Hall", area:"Ehrenfeld", tag:"Rap",
+   why:"Dortmunder Rap, verkopft und trotzdem catchy. Viel Melancholie, viel Witz.",
+   acts:[{n:"Goldroger", u:SC("Goldroger")}]},
+  {day:"mi16", id:"palmen", tix:{status:"gone", url:"https://www.eventim.de/event/bonez-mc-raf-camora-10-jahre-palmen-aus-plastik-arena-tour-2026-lanxess-arena-21864826/"}, time:"19:00", title:"Bonez MC & RAF Camora: 10 Jahre Palmen aus Plastik", venue:"LANXESS arena", area:"Deutz", tag:"Deutschrap",
+   why:"Das Album, das 2016 jeden Sommer beschallt hat, groß in der Arena. Normale Tickets bei Eventim nicht mehr verfügbar.",
+   acts:[{n:"RAF Camora", u:SC("RAF Camora")},{n:"Bonez MC", u:SC("Bonez MC")}]},
+
+  {day:"do17", id:"oiro", time:"abends", title:"Oiro & Kommando Marlies", venue:"Sonic Ballroom", area:"Ehrenfeld", tag:"Punk",
+   why:"Deutschpunk mit Haltung und Melodie, dazu Kommando Marlies. Schweiß, Pogo, Kellerclub.",
+   acts:[{n:"Oiro", u:SC("Oiro")},{n:"Kommando Marlies", u:SC("Kommando Marlies")}]},
+  {day:"do17", id:"jamin", tix:{status:"ok", url:"https://www.eventim.de/event/jamin-roadrunner-tour-2026-club-bahnhof-ehrenfeld-21057370/", price:"35,70 €"}, time:"20:00", title:"Jamin", venue:"Club Bahnhof Ehrenfeld", area:"Ehrenfeld", tag:"Rap/Pop",
+   why:"Deutscher Rap-Pop mit weichen Melodien und viel Gefühl. Roadrunner Tour.",
+   acts:[{n:"Jamin", u:SC("Jamin")}]},
+  {day:"do17", id:"unheilig", tix:{status:"ok", url:"https://www.eventim.de/event/unheilig-special-guests-liebe-glaube-monster-tour-202627-lanxess-arena-20610722/", price:"44,45 €"}, time:"19:15", title:"Unheilig", venue:"LANXESS arena", area:"Deutz", tag:"Dark Pop",
+   why:"Der Graf ist zurück: Pathos, Pyro und „Geboren um zu leben“ für die ganze Arena. Support: Alexander Eder.",
+   acts:[{n:"Unheilig", u:SC("Unheilig")}]},
+  {day:"do17", id:"dangerdan", tix:{status:"gone", url:"https://www.eventim.de/event/danger-dan-keine-angst-tour-palladium-koeln-21774492/"}, time:"20:00", title:"Danger Dan", venue:"Palladium", area:"Mülheim", tag:"Klavier-Rap",
+   why:"Böse Texte am Klavier, zwischen Liedermacher und Rap. Beide Abende im Palladium sind bei Eventim nicht mehr verfügbar.",
+   acts:[{n:"Danger Dan", u:SC("Danger Dan")}]},
+
+  {day:"fr18", id:"rekids", top:true, time:"23:00", title:"House of Rekids: Mathias Kaden, Radio Slave, Sandilé", venue:"Gewölbe", area:"Hans-Böckler-Platz",
+   why:"Radio Slaves Label-Nacht. Groovige, lange Techno-House-Bögen, dazu Mathias Kaden mit Percussion-Liebe. Sehr guter Freitag.",
+   acts:[{n:"Radio Slave", u:SCset("Radio Slave")},{n:"Mathias Kaden", u:SCset("Mathias Kaden")},{n:"Sandilé", u:SCset("Sandilé")}],
+   link:"https://www.technoairlines.com/event/house-of-rekids-with-mathias-kaden-radio-slave-sandile-gewolbe-2026-12-18"},
+  {day:"fr18", id:"daxj", time:"23:00", title:"fi x Dax J & Hoove", venue:"fi", area:"",
+   why:"Dax J spielt schnell, hart und ohne Bremse. Dazu Krackk, Robin Tasi und Thalo Santana. Nichts für sanfte Gemüter.",
+   acts:[{n:"Dax J", u:SCset("Dax J")},{n:"Krackk", u:SCset("Krackk")},{n:"Robin Tasi", u:SCset("Robin Tasi")},{n:"Thalo Santana", u:SCset("Thalo Santana")}],
+   link:"https://www.technoairlines.com/event/fi-x-dax-j-hoove-fi-2026-12-18"},
+  {day:"fr18", id:"publicamusement", time:"23:30", title:"JAKI: Public Amusement", venue:"JAKI", area:"Belgisches Viertel",
+   why:"Kleiner Club, junge Crew, Techno mit Ecken und Kanten. Sedaction, Separat, Ada Luvv, 11:68PM und Candy Jones.",
+   acts:[{n:"Sedaction", u:SCset("Sedaction")},{n:"Separat", u:SCset("Separat")},{n:"Ada Luvv", u:SCset("Ada Luvv")},{n:"11:68PM", u:SCset("11:68PM")},{n:"Candy Jones", u:SCset("Candy Jones")}],
+   link:"https://www.technoairlines.com/event/jaki-presents-public-amusement-jaki-2026-12-18"},
+  {day:"fr18", id:"xmaskrawall", time:"23:00", title:"X-Mas Krawall Tag 1", venue:"Helios37", area:"Ehrenfeld",
+   why:"Weihnachtsfeier mal anders: two girls one mom drehen auf, laut und albern. Dazu Rosilicious und Elyante.",
+   acts:[{n:"two girls one mom", u:SCset("two girls one mom")},{n:"Rosilicious", u:SCset("Rosilicious")},{n:"Elyante", u:SCset("Elyante")}],
+   link:"https://www.technoairlines.com/event/xmas-krawall-all-weekend-long-helios37-2026-12-18"},
+  {day:"fr18", id:"onestepcloser", time:"abends", title:"One Step Closer", venue:"Essigfabrik", area:"Deutz", tag:"Konzert",
+   why:"Falls du vorher was Live willst: melodischer Hardcore aus den USA, emotional und laut.",
+   acts:[{n:"One Step Closer", u:SC("One Step Closer")}]},
+
+  {day:"sa19", id:"acidpauli", top:true, time:"23:00", title:"fi x Acid Pauli & Jonathan Kaspar & Plasma", venue:"fi", area:"",
+   why:"Acid Pauli mischt alles, was groovt: schräg, verspielt, nie langweilig. Jonathan Kaspar ist Kölner Heimspiel. Dazu Egna und Elisen.",
+   acts:[{n:"Acid Pauli", u:SCset("Acid Pauli")},{n:"Jonathan Kaspar", u:SCset("Jonathan Kaspar")},{n:"Egna", u:SCset("Egna")},{n:"Elisen", u:SCset("Elisen")}],
+   link:"https://www.technoairlines.com/event/fi-x-acid-pauli-jonathan-kaspar-plasma-fi-2026-12-19"},
+  {day:"sa19", id:"phantasy", time:"23:00", title:"Phantasy Dance: Ivan Smagghe & dj sweet6teen", venue:"Gewölbe", area:"Hans-Böckler-Platz",
+   why:"Ivan Smagghe ist der König der schrägen, dunklen Dancefloor-Momente. Wave, Acid, Indie-Disco, alles drin.",
+   acts:[{n:"Ivan Smagghe", u:SCset("Ivan Smagghe")},{n:"dj sweet6teen", u:SCset("dj sweet6teen")}],
+   link:"https://www.technoairlines.com/event/phantasy-dance-with-dj-sweet6teen-ivan-smagghe-gewolbe-2026-12-19"},
+  {day:"sa19", id:"somewhen", time:"23:00", title:"ONE:Z mit Somewhen", venue:"Schrotty", area:"",
+   why:"Somewhen spielt dunklen, harten Techno. Schnell, roh, Industriehallen-Gefühl.",
+   acts:[{n:"Somewhen", u:SCset("Somewhen")}],
+   link:"https://www.technoairlines.com/event/onez-w-somewhen-schrotty-2026-12-19"},
+  {day:"sa19", id:"kuko", time:"22:00", title:"UNREAL x KUKO all night long", venue:"Bootshaus", area:"Deutz",
+   why:"Der Kölner KUKO beendet seine Tour zu Hause, eine ganze Nacht allein am Pult. Melodisch, treibend, große Momente.",
+   acts:[{n:"KUKO", note:"all night long", u:SCset("KUKO")}],
+   link:"https://www.technoairlines.com/event/unreal-x-kuko-all-night-long-world-tour-end-of-the-tour-bootshaus-2026-12-19"},
+  {day:"sa19", id:"haller", tix:{status:"ok", url:"https://www.eventim.de/event/haller-gebaeude-9-21581661/", price:"35,95 €"}, time:"20:00", title:"Haller & Band", venue:"Gebäude 9", area:"Deutz", tag:"Konzert",
+   why:"Falls du vorher was Live willst: deutscher Songwriter-Pop mit ehrlichen Texten, diesmal mit Band.",
+   acts:[{n:"Haller", u:SC("Haller")}]},
+
+  {day:"so20", id:"queenkings", tix:{status:"ok", url:"https://www.eventim.de/event/queen-kings-die-kantine-21181458/", price:"32,60 €"}, time:"19:00", title:"The Queen Kings", venue:"Die Kantine", area:"Longerich", tag:"Tribute",
+   why:"Queen-Tribute mit allem Drum und Dran. „Bohemian Rhapsody“ grölen ist ausdrücklich erlaubt.",
+   acts:[{n:"The Queen Kings", u:SC("The Queen Kings")}]},
+  {day:"so20", id:"hoehner", tix:{status:"ok", url:"https://www.eventim.de/event/hoehner-hoehner-weihnacht-2026-maritim-hotel-koeln-21019752/", price:"56,40 €"}, time:"16:00", title:"Höhner Weihnacht", venue:"Maritim Hotel", area:"Altstadt", tag:"Kölsch",
+   why:"Kölsche Weihnacht mit den Höhnern, nachmittags und gemütlich. Laut Eventim stark gefragt.",
+   acts:[{n:"Höhner", u:SC("Höhner")}]},
+  {day:"so20", id:"fabianmueller", tix:{status:"ok", url:"https://www.eventim.de/event/fabian-mueller-koelner-philharmonie-21474530/", price:"34,00 €"}, time:"20:00", title:"Fabian Müller", venue:"Kölner Philharmonie", area:"Altstadt-Nord", tag:"Klassik",
+   why:"Klavierabend in der Philharmonie. Mal kein Bass, nur Flügel und Stille dazwischen. Ermäßigt schon ab 17 €.",
+   acts:[{n:"Fabian Müller", u:SC("Fabian Müller piano")}]},
 ];
 
 /* ── Helfer ── */
@@ -773,7 +810,7 @@ function card(e){
 }
 /* ── Tickets (nur Konzerte). TICKET_AFF später mit Affiliate-Parametern füllen ── */
 const TICKET_AFF = "";
-const TIX_CHECKED = "23.11., 07:40";
+const TIX_CHECKED = "07.12.";
 const withAff = u => TICKET_AFF ? u + (u.includes("?") ? "&" : "?") + TICKET_AFF : u;
 function ticketRow(t){
   const st = {ok:["ok","Tickets da"], hot:["hot","Hohe Nachfrage"], gone:["gone","Keine Tickets mehr"]}[t.status];
